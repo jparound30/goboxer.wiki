@@ -1,7 +1,7 @@
 Welcome to the goboxer wiki!
 
-- [ ] [WIP] improve error handling 
-- [ ] [WIP] add test cases
+- [x] improve error handling 
+- [x] add test cases
 - [ ] JWT auth support
 - [ ] add example code
 - [ ] simple cli tool
